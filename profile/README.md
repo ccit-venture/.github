@@ -1,6 +1,6 @@
 # CCIT Venture Studio
 
-**Inkubator produk digital mahasiswa CCIT, Fakultas Teknik Universitas Indonesia.**
+**Inkubator produk digital mahasiswa CCIT FTUI.**
 Dari ide, dites ke pengguna nyata, sampai jadi produk yang live.
 
 > Bagian dari **[CCIT FTUI](https://ccit.eng.ui.ac.id)**, *Smart Youth Better Future*.
@@ -67,10 +67,10 @@ Materi belajar terbuka dan bisa diikuti mandiri di **[ccit-venture.github.io/mod
 ## Kontak
 
 **CCIT Venture Studio, CCIT FTUI**
-Gedung Engineering Center, Fakultas Teknik Universitas Indonesia, Depok, Jawa Barat
+Gedung Engineering Center, Kampus FTUI, Depok, Jawa Barat
 Institusi: [ccit.eng.ui.ac.id](https://ccit.eng.ui.ac.id)
 
 Program Lead: [Muhamad Hudya Ramadhana](https://github.com/perogeremmer) ·
 Strategic Advisor: [Riza Muhammad Nurman](https://ccit-venture.github.io/mentors)
 
-<sub>© 2026 CCIT Venture Studio · CCIT FTUI, Fakultas Teknik Universitas Indonesia</sub>
+<sub>© 2026 CCIT Venture Studio · CCIT FTUI</sub>
