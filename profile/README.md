@@ -46,12 +46,12 @@ Materi belajar terbuka dan bisa diikuti mandiri di **[ccit-venture.github.io/mod
 
 ## Repositori
 
-| Repo | Isi |
-| --- | --- |
-| [ccit-venture.github.io](https://github.com/ccit-venture/ccit-venture.github.io) | Situs resmi + modul belajar (Astro + Tailwind, GitHub Pages) |
-| [cosign](https://github.com/ccit-venture/cosign) | Platform berbagi portofolio desain untuk Creative Media Class |
-| [dider](https://github.com/ccit-venture/dider) | Digital Reader — platform baca berbasis web |
-| [sat-set-tap](https://github.com/ccit-venture/sat-set-tap) | Proyek mahasiswa CCIT Venture Studio |
+| Repo | Isi | Stack |
+| --- | --- | --- |
+| [ccit-venture.github.io](https://github.com/ccit-venture/ccit-venture.github.io) | Situs resmi + modul belajar | Astro, Tailwind, GitHub Pages |
+| [cosign](https://github.com/ccit-venture/cosign) | CoSign — platform portofolio mahasiswa Creative Media | Bun, Hono, SQLite |
+| [dider](https://github.com/ccit-venture/dider) | Dider — PDF jadi flipbook yang bisa dibuka di browser | Bun, Hono, SQLite |
+| [sat-set-tap](https://github.com/ccit-venture/sat-set-tap) | Akses event berbasis IoT — tap e-KTP via LoRa mesh | Python, ESP32, Raspberry Pi |
 
 ## Mulai dari sini
 
