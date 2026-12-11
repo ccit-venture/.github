@@ -12,7 +12,7 @@ Dari ide, dites ke pengguna nyata, sampai jadi produk yang live.
 
 ---
 
-## Apa ini?
+## Mengenal CCIT Venture Studio
 
 CCIT Venture Studio bukan kelas teori. Ini bengkel produk: mahasiswa dari tiga jurusan
 (**FSD**, **ISA**, **DCM**) membentuk tim, memilih masalah nyata, lalu membangun produk
