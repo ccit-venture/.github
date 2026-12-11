@@ -3,7 +3,7 @@
 **Inkubator produk digital mahasiswa CCIT FTUI.**
 Dari ide, dites ke pengguna nyata, sampai jadi produk yang live.
 
-> Bagian dari **[CCIT FTUI](https://ccit.eng.ui.ac.id)**, *Smart Youth Better Future*.
+> Bagian dari **[CCIT FTUI](https://ccit.eng.ui.ac.id)** - *Smart Youth Better Future*.
 > Situs resmi institusi: [ccit.eng.ui.ac.id](https://ccit.eng.ui.ac.id)
 
 [![Website](https://img.shields.io/badge/website-ccit--venture.github.io-indigo)](https://ccit-venture.github.io)
@@ -66,7 +66,7 @@ Materi belajar terbuka dan bisa diikuti mandiri di **[ccit-venture.github.io/mod
 
 ## Kontak
 
-**CCIT Venture Studio, CCIT FTUI**
+**CCIT Venture Studio - CCIT FTUI**
 Gedung Engineering Center, Kampus FTUI, Depok, Jawa Barat
 Institusi: [ccit.eng.ui.ac.id](https://ccit.eng.ui.ac.id)
 
